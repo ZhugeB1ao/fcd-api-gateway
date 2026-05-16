@@ -1,0 +1,55 @@
+# dependencies
+node_modules/
+
+# env files
+.env
+.env.local
+.env.*.local
+
+# logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# build output
+dist/
+build/
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# protobuf / grpc generated files
+generated/
+proto/generated/
+src/generated/
+*.pb.js
+*.pb.ts
+*.grpc.js
+*.grpc.ts
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# temp
+tmp/
+temp/
+
+# cache
+.cache/
+.eslintcache
+
+# testing
+.nyc_output/
